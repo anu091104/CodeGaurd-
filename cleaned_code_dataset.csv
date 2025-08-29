@@ -1,0 +1,490 @@
+code,label
+print 'Hello World',1
+print('Hello World'),0
+if x = 5:,1
+if x == 5:,0
+"def foo
+  pass",1
+"def foo:
+  pass",0
+"for i in range(5)
+  print(i)",1
+"for i in range(5):
+  print(i)",0
+"my_list = [1, 2, 3",1
+"my_list = [1, 2, 3]",0
+print('Hello',1
+print('Hello'),0
+"def greet(name):
+print('Hello, ' + name)",1
+"def greet(name):
+    print('Hello, ' + name)",0
+if True print('Yes'),1
+if True: print('Yes'),0
+return,1
+"def my_func():
+    return",0
+"import os
+os.system('ls'",1
+"import os
+os.system('ls')",0
+"x = 11
+if x > 10 print(x)",1
+"x = 11
+if x > 10: print(x)",0
+"x = 12
+if x > 10 print(x)",1
+"x = 12
+if x > 10: print(x)",0
+"x = 13
+if x > 10 print(x)",1
+"x = 13
+if x > 10: print(x)",0
+"x = 14
+if x > 10 print(x)",1
+"x = 14
+if x > 10: print(x)",0
+"x = 15
+if x > 10 print(x)",1
+"x = 15
+if x > 10: print(x)",0
+"x = 16
+if x > 10 print(x)",1
+"x = 16
+if x > 10: print(x)",0
+"x = 17
+if x > 10 print(x)",1
+"x = 17
+if x > 10: print(x)",0
+"x = 18
+if x > 10 print(x)",1
+"x = 18
+if x > 10: print(x)",0
+"x = 19
+if x > 10 print(x)",1
+"x = 19
+if x > 10: print(x)",0
+"x = 20
+if x > 10 print(x)",1
+"x = 20
+if x > 10: print(x)",0
+"x = 21
+if x > 10 print(x)",1
+"x = 21
+if x > 10: print(x)",0
+"x = 22
+if x > 10 print(x)",1
+"x = 22
+if x > 10: print(x)",0
+"x = 23
+if x > 10 print(x)",1
+"x = 23
+if x > 10: print(x)",0
+"x = 24
+if x > 10 print(x)",1
+"x = 24
+if x > 10: print(x)",0
+"x = 25
+if x > 10 print(x)",1
+"x = 25
+if x > 10: print(x)",0
+"x = 26
+if x > 10 print(x)",1
+"x = 26
+if x > 10: print(x)",0
+"x = 27
+if x > 10 print(x)",1
+"x = 27
+if x > 10: print(x)",0
+"x = 28
+if x > 10 print(x)",1
+"x = 28
+if x > 10: print(x)",0
+"x = 29
+if x > 10 print(x)",1
+"x = 29
+if x > 10: print(x)",0
+"x = 30
+if x > 10 print(x)",1
+"x = 30
+if x > 10: print(x)",0
+"x = 31
+if x > 10 print(x)",1
+"x = 31
+if x > 10: print(x)",0
+"x = 32
+if x > 10 print(x)",1
+"x = 32
+if x > 10: print(x)",0
+"x = 33
+if x > 10 print(x)",1
+"x = 33
+if x > 10: print(x)",0
+"x = 34
+if x > 10 print(x)",1
+"x = 34
+if x > 10: print(x)",0
+"x = 35
+if x > 10 print(x)",1
+"x = 35
+if x > 10: print(x)",0
+"x = 36
+if x > 10 print(x)",1
+"x = 36
+if x > 10: print(x)",0
+"x = 37
+if x > 10 print(x)",1
+"x = 37
+if x > 10: print(x)",0
+"x = 38
+if x > 10 print(x)",1
+"x = 38
+if x > 10: print(x)",0
+"x = 39
+if x > 10 print(x)",1
+"x = 39
+if x > 10: print(x)",0
+"x = 40
+if x > 10 print(x)",1
+"x = 40
+if x > 10: print(x)",0
+"x = 41
+if x > 10 print(x)",1
+"x = 41
+if x > 10: print(x)",0
+"x = 42
+if x > 10 print(x)",1
+"x = 42
+if x > 10: print(x)",0
+"x = 43
+if x > 10 print(x)",1
+"x = 43
+if x > 10: print(x)",0
+"x = 44
+if x > 10 print(x)",1
+"x = 44
+if x > 10: print(x)",0
+"x = 45
+if x > 10 print(x)",1
+"x = 45
+if x > 10: print(x)",0
+"x = 46
+if x > 10 print(x)",1
+"x = 46
+if x > 10: print(x)",0
+"x = 47
+if x > 10 print(x)",1
+"x = 47
+if x > 10: print(x)",0
+"x = 48
+if x > 10 print(x)",1
+"x = 48
+if x > 10: print(x)",0
+"x = 49
+if x > 10 print(x)",1
+"x = 49
+if x > 10: print(x)",0
+"x = 50
+if x > 10 print(x)",1
+"x = 50
+if x > 10: print(x)",0
+"x = 51
+if x < 100:
+    print('Value:', x)",1
+"x = 51
+if x < 100:
+    print('Value:', x)",0
+"x = 52
+if x < 100:
+    print('Value:', x)",1
+"x = 52
+if x < 100:
+    print('Value:', x)",0
+"x = 53
+if x < 100:
+    print('Value:', x)",1
+"x = 53
+if x < 100:
+    print('Value:', x)",0
+"x = 54
+if x < 100:
+    print('Value:', x)",1
+"x = 54
+if x < 100:
+    print('Value:', x)",0
+"x = 55
+if x < 100:
+    print('Value:', x)",1
+"x = 55
+if x < 100:
+    print('Value:', x)",0
+"x = 56
+if x < 100:
+    print('Value:', x)",1
+"x = 56
+if x < 100:
+    print('Value:', x)",0
+"x = 57
+if x < 100:
+    print('Value:', x)",1
+"x = 57
+if x < 100:
+    print('Value:', x)",0
+"x = 58
+if x < 100:
+    print('Value:', x)",1
+"x = 58
+if x < 100:
+    print('Value:', x)",0
+"x = 59
+if x < 100:
+    print('Value:', x)",1
+"x = 59
+if x < 100:
+    print('Value:', x)",0
+"x = 60
+if x < 100:
+    print('Value:', x)",1
+"x = 60
+if x < 100:
+    print('Value:', x)",0
+"x = 61
+if x < 100:
+    print('Value:', x)",1
+"x = 61
+if x < 100:
+    print('Value:', x)",0
+"x = 62
+if x < 100:
+    print('Value:', x)",1
+"x = 62
+if x < 100:
+    print('Value:', x)",0
+"x = 63
+if x < 100:
+    print('Value:', x)",1
+"x = 63
+if x < 100:
+    print('Value:', x)",0
+"x = 64
+if x < 100:
+    print('Value:', x)",1
+"x = 64
+if x < 100:
+    print('Value:', x)",0
+"x = 65
+if x < 100:
+    print('Value:', x)",1
+"x = 65
+if x < 100:
+    print('Value:', x)",0
+"x = 66
+if x < 100:
+    print('Value:', x)",1
+"x = 66
+if x < 100:
+    print('Value:', x)",0
+"x = 67
+if x < 100:
+    print('Value:', x)",1
+"x = 67
+if x < 100:
+    print('Value:', x)",0
+"x = 68
+if x < 100:
+    print('Value:', x)",1
+"x = 68
+if x < 100:
+    print('Value:', x)",0
+"x = 69
+if x < 100:
+    print('Value:', x)",1
+"x = 69
+if x < 100:
+    print('Value:', x)",0
+"x = 70
+if x < 100:
+    print('Value:', x)",1
+"x = 70
+if x < 100:
+    print('Value:', x)",0
+"x = 71
+if x < 100:
+    print('Value:', x)",1
+"x = 71
+if x < 100:
+    print('Value:', x)",0
+"x = 72
+if x < 100:
+    print('Value:', x)",1
+"x = 72
+if x < 100:
+    print('Value:', x)",0
+"x = 73
+if x < 100:
+    print('Value:', x)",1
+"x = 73
+if x < 100:
+    print('Value:', x)",0
+"x = 74
+if x < 100:
+    print('Value:', x)",1
+"x = 74
+if x < 100:
+    print('Value:', x)",0
+"x = 75
+if x < 100:
+    print('Value:', x)",1
+"x = 75
+if x < 100:
+    print('Value:', x)",0
+"x = 76
+if x < 100:
+    print('Value:', x)",1
+"x = 76
+if x < 100:
+    print('Value:', x)",0
+"x = 77
+if x < 100:
+    print('Value:', x)",1
+"x = 77
+if x < 100:
+    print('Value:', x)",0
+"x = 78
+if x < 100:
+    print('Value:', x)",1
+"x = 78
+if x < 100:
+    print('Value:', x)",0
+"x = 79
+if x < 100:
+    print('Value:', x)",1
+"x = 79
+if x < 100:
+    print('Value:', x)",0
+"x = 80
+if x < 100:
+    print('Value:', x)",1
+"x = 80
+if x < 100:
+    print('Value:', x)",0
+"x = 81
+if x < 100:
+    print('Value:', x)",1
+"x = 81
+if x < 100:
+    print('Value:', x)",0
+"x = 82
+if x < 100:
+    print('Value:', x)",1
+"x = 82
+if x < 100:
+    print('Value:', x)",0
+"x = 83
+if x < 100:
+    print('Value:', x)",1
+"x = 83
+if x < 100:
+    print('Value:', x)",0
+"x = 84
+if x < 100:
+    print('Value:', x)",1
+"x = 84
+if x < 100:
+    print('Value:', x)",0
+"x = 85
+if x < 100:
+    print('Value:', x)",1
+"x = 85
+if x < 100:
+    print('Value:', x)",0
+"x = 86
+if x < 100:
+    print('Value:', x)",1
+"x = 86
+if x < 100:
+    print('Value:', x)",0
+"x = 87
+if x < 100:
+    print('Value:', x)",1
+"x = 87
+if x < 100:
+    print('Value:', x)",0
+"x = 88
+if x < 100:
+    print('Value:', x)",1
+"x = 88
+if x < 100:
+    print('Value:', x)",0
+"x = 89
+if x < 100:
+    print('Value:', x)",1
+"x = 89
+if x < 100:
+    print('Value:', x)",0
+"x = 90
+if x < 100:
+    print('Value:', x)",1
+"x = 90
+if x < 100:
+    print('Value:', x)",0
+"x = 91
+if x < 100:
+    print('Value:', x)",1
+"x = 91
+if x < 100:
+    print('Value:', x)",0
+"x = 92
+if x < 100:
+    print('Value:', x)",1
+"x = 92
+if x < 100:
+    print('Value:', x)",0
+"x = 93
+if x < 100:
+    print('Value:', x)",1
+"x = 93
+if x < 100:
+    print('Value:', x)",0
+"x = 94
+if x < 100:
+    print('Value:', x)",1
+"x = 94
+if x < 100:
+    print('Value:', x)",0
+"x = 95
+if x < 100:
+    print('Value:', x)",1
+"x = 95
+if x < 100:
+    print('Value:', x)",0
+"x = 96
+if x < 100:
+    print('Value:', x)",1
+"x = 96
+if x < 100:
+    print('Value:', x)",0
+"x = 97
+if x < 100:
+    print('Value:', x)",1
+"x = 97
+if x < 100:
+    print('Value:', x)",0
+"x = 98
+if x < 100:
+    print('Value:', x)",1
+"x = 98
+if x < 100:
+    print('Value:', x)",0
+"x = 99
+if x < 100:
+    print('Value:', x)",1
+"x = 99
+if x < 100:
+    print('Value:', x)",0
+"x = 100
+if x < 100:
+    print('Value:', x)",1
+"x = 100
+if x < 100:
+    print('Value:', x)",0
